@@ -10,6 +10,8 @@
 - [Visit My Portfolio](https://datascienceportfol.io/ownmdsaifulislam)
 # Pizza Sales Report – Power BI Dashboard
 
+![Home Dashboard](project_img1.png)
+
 ## Project Overview
 
 This project demonstrates **SQL-based data analysis** on a Coffee Shop database using MySQL. The objective of the project is to answer key business questions related to sales performance, customer behavior, product demand, market potential, and revenue growth across different cities.
