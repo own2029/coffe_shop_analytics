@@ -30,7 +30,7 @@ The analysis is based on the following relational database schema:
 * **sales** — Stores transaction-level sales data including product, customer, date, and total sale amount.
 
 ### Entity Relationship Diagram (ERD)
-![Home Dashboard]('ER diagram.png')
+![Home Dashboard](ER%20diagram.png)
 
 The relationships among the tables were manually created using **Primary Keys (PK)** and **Foreign Keys (FK)** in MySQL Workbench.
 
